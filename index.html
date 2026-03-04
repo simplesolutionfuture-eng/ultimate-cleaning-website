@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ultimate Cleaning Services - Quality cleaning solutions for your home and office." />
+    <title>Ultimate Cleaning Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="icon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#booking">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Welcome to Ultimate Cleaning Services</h1>
+            <p>Your satisfaction is our priority!</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Residential Cleaning</li>
+                <li>Commercial Cleaning</li>
+                <li>Carpet Cleaning</li>
+                <li>Window Washing</li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We are a team of dedicated cleaning professionals committed to providing top-notch cleaning services.</p>
+        </section>
+
+        <section id="booking">
+            <h2>Book a Cleaning</h2>
+            <form action="/book" method="POST" aria-label="Booking Form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <label for="contact">Contact Details:</label>
+                <input type="email" id="contact" name="contact" required>
+
+                <button type="submit">Submit Booking</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, feel free to reach out!</p>
+            <address>
+                <p>Email: support@ultimatecleaning.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ultimate Cleaning Services. All rights reserved.</p>
+    </footer>
+</body>
+</html>
